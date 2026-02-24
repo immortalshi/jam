@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "jammod:apple_jam"
+    },
+    "B": {
+      "item": "jammod:berry_jam"
+    },
+    "C": {
+      "item": "jammod:light_berry_jam"
+    },
+    "D": {
+      "item": "jammod:chorus_jam"
+    },
+    "E": {
+      "item": "minecraft:iron_block"
+    },
+    "F": {
+      "item": "jammod:golden_apple_jam"
+    },
+    "G": {
+      "item": "jammod:enchanted_golden_apple_jam"
+    },
+    "H": {
+      "item": "jammod:mix_jam"
+    },
+    "I": {
+      "item": "jammod:poppy_jam"
+    }
+  },
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GHI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "jammod:jam_machine_block"
+  }
+}

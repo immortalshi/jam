@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:enchanted_golden_apple"
+    },
+    {
+      "item": "jammod:jam_bottle"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "jammod:enchanted_golden_apple_jam",
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "minecraft:mending": 1
+        }
+      }
+    }
+  }
+}

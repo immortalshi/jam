@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "jammod:mix_jam",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jammod:enchanted_golden_apple_jam",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jammod:poppy_jam",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jammod:golden_apple_jam",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jammod:chorus_jam",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jammod:apple_jam",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jammod:berry_jam",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jammod:light_berry_jam",
+          "weight": 60
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "itemGroup.jammod": "码农物语-果酱",
+  "item.jammod.cake_slice": "小蛋糕",
+  "item.jammod.apple_slice": "苹果片",
+  "item.jammod.golden_apple_slice": "金苹果片",
+  "item.jammod.enchanted_golden_apple_slice": "附魔金苹果片",
+  "item.jammod.jam_bottle": "果酱瓶",
+  "item.jammod.berry_jam": "甜浆果果酱",
+  "item.jammod.chorus_jam": "紫颂果果酱",
+  "item.jammod.light_berry_jam": "发光浆果果酱",
+  "item.jammod.apple_jam": "苹果果酱",
+  "item.jammod.golden_apple_jam": "金苹果果酱",
+  "item.jammod.enchanted_golden_apple_jam": "附魔金苹果果酱",
+  "item.jammod.mix_jam": "什锦果酱",
+  "item.jammod.poppy_jam": "虞美人精粹",
+  
+  
+  "block.jammod.jam_bottle_block": "果酱瓶",
+  "block.jammod.apple_jam_block": "苹果果酱",
+  "block.jammod.golden_apple_jam_block": "金苹果果酱",
+  "block.jammod.enchanted_golden_apple_jam_block": "附魔金苹果果酱",
+
+  "block.jammod.berry_jam_block": "甜浆果果酱",
+  "block.jammod.light_berry_jam_block": "发光浆果果酱",
+  "block.jammod.chorus_jam_block": "紫颂果果酱",
+  "block.jammod.mix_jam_block": "什锦果酱",
+  "block.jammod.poppy_jam_block": "虞美人精粹",
+  "block.jammod.double_jam_box": "果酱收纳盒",
+  "block.jammod.jam_machine_block": "果酱贩卖机",
+  
+
+  "effect.jammod.mix_effect": "巨大化",
+  "effect.jammod.small_effect": "缩小",
+  "effect.jammod.restore_effect": "还原",
+
+  "item.minecraft.potion.effect.mix_potion": "巨大化药水",
+  "item.minecraft.splash_potion.effect.mix_potion": "喷溅型巨大化药水",
+  "item.minecraft.lingering_potion.effect.mix_potion": "滞留型巨大化药水",
+  "item.minecraft.potion.effect.small_potion": "缩小药水",
+  "item.minecraft.splash_potion.effect.small_potion": "喷溅型缩小药水",
+  "item.minecraft.lingering_potion.effect.small_potion": "滞留型缩小药水",
+  "item.minecraft.potion.effect.restore_potion": "还原药水",
+  "item.minecraft.splash_potion.effect.restore_potion": "喷溅型还原药水",
+  "item.minecraft.lingering_potion.effect.restore_potion": "滞留型还原药水"
+}

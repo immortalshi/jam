@@ -1,0 +1,26 @@
+
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:poppy"
+    },
+    {
+      "item": "minecraft:poppy"
+    },
+    {
+      "item": "minecraft:poppy"
+    },
+    {
+      "item": "minecraft:poppy"
+    },
+    {
+      "item": "jammod:jam_bottle"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "jammod:poppy_jam"
+  }
+}

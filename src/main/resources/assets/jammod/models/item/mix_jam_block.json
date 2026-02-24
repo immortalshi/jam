@@ -1,0 +1,35 @@
+{
+  "parent": "jammod:block/mix_jam_block",
+  "overrides": [
+    {
+      "predicate": {
+        "jammod:size": 4
+      },
+      "model": "jammod:block/mix_jam_block"
+    },
+    {
+      "predicate": {
+        "jammod:size": 3
+      },
+      "model": "jammod:block/mix_jam_block2"
+    },
+    {
+      "predicate": {
+        "jammod:size": 2
+      },
+      "model": "jammod:block/mix_jam_block3"
+    },
+    {
+      "predicate": {
+        "jammod:size": 1
+      },
+      "model": "jammod:block/mix_jam_block4"
+    },
+    {
+      "predicate": {
+        "jammod:size": 0
+      },
+      "model": "jammod:block/mix_jam_block3"
+    }
+  ]
+}

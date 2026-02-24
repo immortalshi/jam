@@ -1,0 +1,48 @@
+{
+  "itemGroup.jammod": "Jam Mod",
+  "item.jammod.cake_slice": "Cake Slice",
+  "item.jammod.apple_slice": "Apple Slice",
+  "item.jammod.golden_apple_slice": "Golden Apple Slice",
+  "item.jammod.enchanted_golden_apple_slice": "Enchanted Golden Apple Slice",
+  "item.jammod.jam_bottle": "Jam Bottle",
+  "item.jammod.berry_jam": "Berry Jam",
+  "item.jammod.chorus_jam": "Chorus Jam",
+  "item.jammod.light_berry_jam": "Light Berry Jam",
+  "item.jammod.apple_jam": "Apple Jam",
+  "item.jammod.golden_apple_jam": "Golden Apple Jam",
+  "item.jammod.enchanted_golden_apple_jam": "Enchanted Golden Apple Jam",
+  "item.jammod.mix_jam": "Mix Jam",
+  "item.jammod.poppy_jam": "Poppy Jam",
+  
+  "block.jammod.jam_bottle_block": "Jam Bottle Block",
+  "block.jammod.apple_jam_block": "Apple Jam Block",
+  "block.jammod.golden_apple_jam_block": "Golden Apple Jam Block",
+  "block.jammod.enchanted_golden_apple_jam_block": "Enchanted Golden Apple Jam Block",
+  "block.jammod.berry_jam_block": "Berry Jam Block",
+  "block.jammod.light_berry_jam_block": "Light Berry Jam Block",
+  "block.jammod.chorus_jam_block": "Chorus Jam Block",
+  "block.jammod.mix_jam_block": "Mix Jam Block",
+  "block.jammod.poppy_jam_block": "Poppy Jam Block",
+  "block.jammod.double_jam_box": "Double Jam Box",
+  "block.jammod.jam_machine_block": "Jam Machine Box",
+
+
+
+
+  
+
+  "effect.jammod.mix_effect": "Gigantification",
+  "effect.jammod.small_effect": "Small",
+  "effect.jammod.restore_effect": "Restore",
+
+
+  "item.minecraft.potion.effect.mix_potion": "Mix Potion",
+  "item.minecraft.splash_potion.effect.mix_potion": "Mix Splash Potion",
+  "item.minecraft.lingering_potion.effect.mix_potion": "Mix Lingering Potion",
+  "item.minecraft.potion.effect.small_potion": "Small Potion",
+  "item.minecraft.splash_potion.effect.small_potion": "Small Splash Potion",
+  "item.minecraft.lingering_potion.effect.small_potion": "Small Lingering Potion",
+  "item.minecraft.potion.effect.restore_potion": "Restore Potion",
+  "item.minecraft.splash_potion.effect.restore_potion": "Restore Splash Potion",
+  "item.minecraft.lingering_potion.effect.restore_potion": "Restore Lingering Potion"
+}

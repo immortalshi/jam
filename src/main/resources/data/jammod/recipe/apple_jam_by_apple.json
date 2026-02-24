@@ -1,0 +1,17 @@
+
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:apple"
+    },
+    {
+      "item": "jammod:jam_bottle"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "jammod:apple_jam"
+  }
+}

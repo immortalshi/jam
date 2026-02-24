@@ -1,0 +1,14 @@
+{
+  "jam_grow": {
+    "subtitle": "sounds.jammod.jam_grow",
+    "sounds": [
+      "jammod:jam_grow",
+      "jammod:jam_grow1",
+      "jammod:jam_grow2",
+      "jammod:jam_grow3",
+      "jammod:jam_grow4",
+      "jammod:jam_grow5",
+      "jammod:jam_grow6"
+    ]
+  }
+}

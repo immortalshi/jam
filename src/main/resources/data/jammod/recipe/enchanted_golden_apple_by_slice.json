@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "jammod:enchanted_golden_apple_slice"
+    },
+    {
+      "item": "jammod:enchanted_golden_apple_slice"
+    },
+    {
+      "item": "jammod:enchanted_golden_apple_slice"
+    },
+    {
+      "item": "jammod:enchanted_golden_apple_slice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:enchanted_golden_apple"
+  }
+}

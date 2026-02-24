@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "jammod:block/jam_machine_block",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "jammod:block/jam_machine_block",
+      "y": 0
+    },
+    "facing=south": {
+      "model": "jammod:block/jam_machine_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "jammod:block/jam_machine_block",
+      "y": 270
+    }
+  }
+}
