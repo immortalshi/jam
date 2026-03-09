@@ -1,4 +1,6 @@
 package com.bird.jammod.datagen;
 
-public class ModBlockStateProvider {
+public class
+ModBlockStateProvider {
+
 }

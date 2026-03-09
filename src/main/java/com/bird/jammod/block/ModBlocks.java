@@ -25,62 +25,62 @@ public class ModBlocks {
             registerBlock("jam_bottle_block", () -> new JamBottleBlock(Block.Properties.of()
                     .strength(0.1f)
                     .sound(SoundType.GLASS)
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
     public static final DeferredBlock<Block> BERRY_JAM_BLOCK =
             registerBlock("berry_jam_block", () -> new BerryJamBlock(Block.Properties.of()
                     .strength(0.1f)
                     .sound(SoundType.GLASS)
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
 
     public static final DeferredBlock<Block> CHORUS_JAM_BLOCK =
             registerBlock("chorus_jam_block", () -> new ChorusJamBlock(Block.Properties.of()
                     .strength(0.1f)
                     .sound(SoundType.GLASS)
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
 
     public static final DeferredBlock<Block> LIGHT_BERRY_JAM_BLOCK =
             registerBlock("light_berry_jam_block", () -> new LightBerryJamBlock(Block.Properties.of()
                     .strength(0.1f)
                     .sound(SoundType.GLASS)
                     .lightLevel((s -> 15))
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
 
     public static final DeferredBlock<Block> APPLE_JAM_BLOCK =
             registerBlock("apple_jam_block", () -> new AppleJamBlock(Block.Properties.of()
                     .strength(0.1f)
                     .sound(SoundType.GLASS)
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
 
     public static final DeferredBlock<Block> GOLDEN_APPLE_JAM_BLOCK =
             registerBlock("golden_apple_jam_block", () -> new GoldenAppleJamBlock(Block.Properties.of()
                     .strength(0.1f)
                     .sound(SoundType.GLASS)
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
 
     public static final DeferredBlock<Block> ENCHANTED_GOLDEN_APPLE_JAM_BLOCK =
             registerBlock("enchanted_golden_apple_jam_block", () -> new EnchantedGoldenAppleBlock(Block.Properties.of()
                     .strength(0.1f)
                     .sound(SoundType.GLASS)
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
 
     public static final DeferredBlock<Block> MIX_JAM_BLOCK =
             registerBlock("mix_jam_block", () -> new MixJamBlock(Block.Properties.of()
                     .strength(0.1f)
                     .sound(SoundType.GLASS)
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
 
     public static final DeferredBlock<Block> POPPY_JAM_BLOCK =
             registerBlock("poppy_jam_block", () -> new PoppyJamBlock(Block.Properties.of()
                     .strength(0.1f)
                     .sound(SoundType.GLASS)
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
 
     public static final DeferredBlock<Block> DOUBLE_JAM_BOX_BLOCK =
             registerBlock("double_jam_box", () -> new DoubleJamBoxBlock(Block.Properties.of()
                     .strength(4f)
                     .sound(SoundType.WOOD)
                     .lightLevel((s -> 15))
-                    .noOcclusion()));
+                    .noOcclusion().noLootTable()));
 
     public static final DeferredBlock<Block> JAM_MACHINE_BLOCK =
             registerBlock("jam_machine_block", () -> new JamMachineBlock(Block.Properties.of()

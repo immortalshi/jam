@@ -27,8 +27,9 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
     @Override
     protected void generate() {
 //        dropSelf(ModBlocks.JAM_BOTTLE_BLOCK.get());
+        dropSelf(ModBlocks.JAM_MACHINE_BLOCK.get());
 
-        add(ModBlocks.JAM_BOTTLE_BLOCK.get(), createSingleItemTable(ModBlocks.JAM_BOTTLE_BLOCK.get()));
+//        add(ModBlocks.JAM_BOTTLE_BLOCK.get(), createSingleItemTable(ModBlocks.JAM_BOTTLE_BLOCK.get()));
     }
 
     public LootTable.Builder createMultipleOreDrops(Block block, Item item, float min, float max) {
